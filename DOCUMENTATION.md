@@ -19,7 +19,7 @@ a. Installation and Setup
 - Open the project folder in Visual Studio Code.
 - Open the terminal and install dependencies:
 
-        npm install
+        npm install --legacy-peer-deps
 
 b. Start the development server:
 
