@@ -9,40 +9,29 @@ with no math libraries.
 
 
 ## 1. How to run the program
+Requirements
+- Node.js (LTS version)
+- npm (included with Node.js)
+- Modern web browser (Chrome, Edge, or Safari)
 
-### Option A: Just open the app (no install)
-Requirements: any modern web browser (Chrome, Edge, Safari).
-No other installation, no build step, no libraries to download.
-  1. Download or unzip the project folder `pabili`.
-  2. Open the built file `index.html` (or `dist/index.html`) by double-clicking it, or drag it into a browser window.
-  3. That's it. The app runs fully offline.
-    *(If you are online, it also loads Google Fonts for nicer text. Offline, it falls back to system fonts.)*
+a. Installation and Setup
+- Download or extract the project folder.
+- Open the project folder in Visual Studio Code.
+- Open the terminal and install dependencies:
 
-### Option B: Run from the source code
-Requirements: Node.js 20 or newer and npm.
-(If not installed, try open Powershell and paste this command) 
-winget install OpenJS.NodeJS.LTS
+        npm install
 
-1. Open a terminal inside the project folder.
-2. Install the packages:
-
-        npm install --legacy-peer-deps
-
-3. Start the local test server:
+b. Start the development server:
 
         npm run dev
 
-4. Open the link shown in the terminal (usually `http://localhost:5173`).
+c. Open the local URL provided by Vite (usually http://localhost:5173) in your browser.
 
-### Option C: Build your own single file
-1. Do steps 1 and 2 from Option B.
-2. Run:
-
+Production Build
+To generate the production-ready files, run:
+        
         npm run build
 
-3. The finished app is created at `dist/index.html`. It is one readable,
-   non-minified file, so you can open it directly or share it.
-4. To test the finished build, run `npm run preview`.
 
 ### Commands at a glance
 
