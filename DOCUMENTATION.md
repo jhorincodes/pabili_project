@@ -97,7 +97,7 @@ All of this lives in `src/core/math/linearAlgebra.js`.
 | jsPDF + jspdf-autotable | PDF export |
 The Linear Algebra itself uses no math library. It is plain JavaScript.
 
-## 6. Notes and credits
+## 5. Notes and credits
 - Prices are estimates for planning only, not live store prices.
 - The Linear Algebra and data layer is plain JavaScript (ES modules). The screens use React.
 - The `.d.ts` files next to the JS modules only describe their types for the
