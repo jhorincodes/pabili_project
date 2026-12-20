@@ -9,7 +9,10 @@ with no math libraries.
 
 
 ## 1. How to run the program
-Requirements
+Our program is accessible online via link (ctrl + click the link/copy and paste it in browser):
+https://pabili-sulit-pack.vercel.app/
+
+Requirements to run the program using the source code:
 - Node.js (LTS version)
 - npm (included with Node.js)
 - Modern web browser (Chrome, Edge, or Safari)
