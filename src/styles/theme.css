@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Baloo 2", "Nunito", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Nunito", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+:root {
+  --p-bg: #F3F8FF;
+  --p-ink: #26324A;
+  --p-mute: #55637F;
+  --p-line: #D9E4F2;
+  --p-blue: #3F5FA8;
+  --p-sky: #CFE3FF;
+  --p-sky-b: #8FB4EE;
+  --p-sign: #FFE9A0;
+  --p-sign-b: #E8C95C;
+  --p-ok: #D3F2E0;
+  --p-ok-b: #8FD3AE;
+  --p-ok-ink: #1B5E3A;
+  --p-lav: #E6DEFF;
+  --p-lav-b: #B3A2EE;
+  --p-bad: #FFD9E2;
+  --p-bad-b: #F0A3B7;
+  --p-bad-ink: #8A1F3A;
+  --p-awn: #F4A9BC;
+}
+
+@layer base {
+  html {
+    background-color: var(--p-bg);
+    color: var(--p-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--p-bg);
+    color: var(--p-ink);
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 3px solid var(--p-blue);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

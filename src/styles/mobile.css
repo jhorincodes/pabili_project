@@ -1,0 +1,20 @@
+/* Phone layout. */
+/* ===== Mobile: turn the basket table into stacked cards (no sideways scroll) ===== */
+@media (max-width: 767px) {
+  .mcards, .mcards thead, .mcards tbody, .mcards tfoot { display: block; width: 100%; }
+  .mcards thead { display: none; }
+  .mcards tbody tr { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px 8px; padding: 14px 12px; border-bottom: 1px solid #D9E4F2; }
+  .mcards tbody td { display: block; padding: 0 !important; min-width: 0; text-align: left !important; }
+  .mcards tbody td:nth-child(1) { grid-column: 1 / -1; }
+  .mcards tbody td:nth-child(2) { grid-column: span 3; }
+  .mcards tbody td:nth-child(3) { grid-column: span 3; display: flex; justify-content: flex-end; }
+  .mcards tbody td[data-label] { grid-column: span 2; }
+  .mcards tbody td[data-label]::before { content: attr(data-label); display: block; font-size: 10px; font-weight: 800; color: #55637F; margin-bottom: 2px; }
+  .mcards tbody td[data-label] > div { align-items: stretch !important; }
+  .mcards tbody td[data-label] input { width: 100% !important; min-width: 0; }
+  .mcards tbody td:nth-last-child(2) { grid-column: span 3; }
+  .mcards tbody td:last-child { grid-column: span 3; display: flex; justify-content: flex-end; }
+  .mcards tfoot tr { display: flex; flex-wrap: wrap; gap: 6px 14px; padding: 12px; }
+  .mcards tfoot td { display: block; padding: 0 !important; }
+  .mcards tfoot td[data-label]::before { content: attr(data-label) ": "; font-weight: 700; color: #55637F; }
+}

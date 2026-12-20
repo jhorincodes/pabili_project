@@ -1,0 +1,209 @@
+/* Reusable look of Pabili: awning, buttons, price tags, cats, sliders, matrix brackets. */
+/* Iconic pastel pink & white tindahan awning */
+.pabili-awning {
+  height: 14px;
+  background: repeating-linear-gradient(90deg, #F4A9BC 0 24px, #FFFFFF 24px 48px);
+}
+
+.pabili-awning-scallops {
+  position: relative;
+}
+
+.pabili-awning-scallops::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 14px;
+  height: 10px;
+  pointer-events: none;
+  background: radial-gradient(circle at 12px 0, #F4A9BC 12px, transparent 12.5px) 0 0 / 48px 10px;
+}
+
+/* Pastel front welcome backdrop */
+.pabili-front-bg {
+  background: linear-gradient(160deg, #CFE3FF 0%, #E6DEFF 55%, #FFD9E2 100%);
+}
+
+/* Soft pastel card shadow */
+.pabili-card {
+  background: #FFFFFF;
+  border-radius: 20px;
+  border: 1.5px solid #D9E4F2;
+  box-shadow: 0 1px 0 #D9E4F2, 0 8px 20px rgba(80, 90, 150, 0.08);
+}
+
+/* Signature yellow price tag chip with tiny hole */
+.pabili-price-tag {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 9px 1px 17px;
+  border-radius: 4px 10px 10px 4px;
+  background: #FFE9A0;
+  color: #26324A;
+  font-family: var(--font-display);
+  font-weight: 800;
+}
+
+.pabili-price-tag::before {
+  content: "";
+  position: absolute;
+  left: 6px;
+  top: 50%;
+  width: 5px;
+  height: 5px;
+  margin-top: -2.5px;
+  border-radius: 50%;
+  background: #FFFFFF;
+}
+
+/* Tactile chunky 3D-feel pastel buttons */
+.pabili-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border-radius: 14px;
+  border: 2px solid #E8C95C;
+  border-bottom-width: 4px;
+  background: #FFE9A0;
+  color: #26324A;
+  font-family: var(--font-display);
+  font-weight: 800;
+  transition: transform 100ms ease, border-bottom-width 100ms ease, background-color 150ms ease;
+  user-select: none;
+}
+
+.pabili-btn:active:not(:disabled) {
+  transform: translateY(2px);
+  border-bottom-width: 2px;
+}
+
+.pabili-btn:disabled {
+  opacity: 0.48;
+  cursor: not-allowed;
+}
+
+.pabili-btn-sky {
+  background: #CFE3FF;
+  border-color: #8FB4EE;
+}
+
+.pabili-btn-mint {
+  background: #D3F2E0;
+  border-color: #8FD3AE;
+  color: #1B5E3A;
+}
+
+.pabili-btn-lav {
+  background: #E6DEFF;
+  border-color: #B3A2EE;
+}
+
+.pabili-btn-pink {
+  background: #FFD9E2;
+  border-color: #F0A3B7;
+  color: #8A1F3A;
+}
+
+.pabili-btn-white {
+  background: #FFFFFF;
+  border-color: #CFDDEE;
+}
+
+/* Cute bouncing SVG cats on welcome screen */
+.pabili-cat {
+  cursor: pointer;
+  outline: none;
+  transform-box: fill-box;
+  transform-origin: center bottom;
+  animation: pabili-bob 3.4s ease-in-out infinite;
+  transition: transform 180ms ease;
+}
+
+.pabili-cat-2 {
+  animation-delay: 0.4s;
+}
+
+.pabili-cat-3 {
+  animation-delay: 0.8s;
+}
+
+.pabili-cat:hover,
+.pabili-cat:focus-visible {
+  transform: translateY(-7px) scale(1.04);
+  animation: none;
+}
+
+@keyframes pabili-bob {
+  50% {
+    transform: translateY(-3px);
+  }
+}
+
+/* Custom pastel range slider */
+input[type="range"].cm-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 8px;
+  border-radius: 9999px;
+  background: #E6EEF9;
+  border: 1px solid #CFDDEE;
+  cursor: pointer;
+}
+
+input[type="range"].cm-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  background: #FFE9A0;
+  border: 2.5px solid #E8C95C;
+  box-shadow: 0 2px 4px rgba(80, 90, 150, 0.2);
+  transition: transform 150ms ease;
+}
+
+input[type="range"].cm-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+}
+
+input[type="range"].cm-slider::-moz-range-thumb {
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  background: #FFE9A0;
+  border: 2.5px solid #E8C95C;
+  box-shadow: 0 2px 4px rgba(80, 90, 150, 0.2);
+}
+
+/* Bracket rendering for mathematical matrices */
+.matrix-bracket {
+  position: relative;
+  display: inline-grid;
+  padding: 6px 12px;
+}
+
+.matrix-bracket::before,
+.matrix-bracket::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 7px;
+  border: 2px solid #3F5FA8;
+  pointer-events: none;
+}
+
+.matrix-bracket::before {
+  left: 0;
+  border-right: none;
+  border-radius: 4px 0 0 4px;
+}
+
+.matrix-bracket::after {
+  right: 0;
+  border-left: none;
+  border-radius: 0 4px 4px 0;
+}
